@@ -1,5 +1,5 @@
 # Índice de Ejercicios
-##Programacón Orientada a Objetos
+## Programacón Orientada a Objetos
 *[ejericio 1]
 *
 *
