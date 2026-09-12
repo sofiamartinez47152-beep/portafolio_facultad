@@ -2,7 +2,7 @@
 ## Programacón Orientada a Objetos
 ### Unidad 2
 #### Ejercitación 2.1:
-* Ejercicio 2.1.1 (https://github.com/sofiamartinez47152-beep/ej_2.1.1_Persona)
+* [Ejercicio 2.1.1] (https://github.com/sofiamartinez47152-beep/ej_2.1.1_Persona)
 * Ejercicio 2.1.2 ( )
 * Ejercicio 2.1.3 ( )
 * Ejercicio 2.1.4 ( )
