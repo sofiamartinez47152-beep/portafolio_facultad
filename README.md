@@ -7,7 +7,7 @@
 * [Ejercicio 2.1.3.Auto](https://github.com/sofiamartinez47152-beep/ej_2.1.3_Auto)
 * [Ejercicio 2.1.4.Calculadora](https://github.com/sofiamartinez47152-beep/ej_2.1.4_Calculadora)
 * [Ejercicio 2.1.5.Contador](https://github.com/sofiamartinez47152-beep/ej_2.1.5_Contador)
-* [Ejercicio 2.1.6.Libro]()
+* [Ejercicio 2.1.6.Libro](https://github.com/sofiamartinez47152-beep/ej_2.1.6_Libro)
 * [Ejercicio 2.1.7.CuentaBancaria]()
 * [Ejercicio 2.1.8.Estudiante.ArrayList]()
 * [Ejercicio 2.1.9.Producto.CarritoDeCompras]()
