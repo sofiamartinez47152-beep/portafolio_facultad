@@ -5,7 +5,7 @@
 * [Ejercicio 2.1.1.Persona](https://github.com/sofiamartinez47152-beep/ej_2.1.1_Persona)
 * [Ejercicio 2.1.2.Mascota](https://github.com/sofiamartinez47152-beep/ej_2.1.2_Mascota)
 * [Ejercicio 2.1.3.Auto](https://github.com/sofiamartinez47152-beep/ej_2.1.3_Auto)
-* [Ejercicio 2.1.4.Calculadora]()
+* [Ejercicio 2.1.4.Calculadora](https://github.com/sofiamartinez47152-beep/ej_2.1.4_Calculadora)
 * [Ejercicio 2.1.5.Contador]()
 * [Ejercicio 2.1.6.Libro]()
 * [Ejercicio 2.1.7.CuentaBancaria]()
