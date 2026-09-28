@@ -1,4 +1,4 @@
-# Índice de Ejercicios
+# Ejercicios
 ## Programacón Orientada a Objetos
 ### Unidad 2
 #### Ejercitación 2.1:
