@@ -27,7 +27,7 @@
 ### Unidad 2
 #### Ejercitación 2.1:
 * [Ejercicio 2.1.1.Configuración](https://github.com/sofiamartinez47152-beep/ej_2.1.1_Configuracion)
-* [Ejercicio 2.1.2](https://github.com/sofiamartinez47152-beep/ej_2.1.2_ConexionBD)
+* [Ejercicio 2.1.2.ConexiónBD](https://github.com/sofiamartinez47152-beep/ej_2.1.2_ConexionBD)
 * [Ejercicio 2.1.3]()
 * [Ejercicio 2.1.4]()
 * [Ejercicio 2.1.5]()
