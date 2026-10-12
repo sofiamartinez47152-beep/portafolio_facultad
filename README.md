@@ -35,7 +35,7 @@
 * [Ejercicio 2.1.7.ColaImpresión](https://github.com/sofiamartinez47152-beep/ej_2.1.7_ColaImpresion)
 * [Ejercicio 2.1.8.InyecciónDependencias](https://github.com/sofiamartinez47152-beep/ej_2.1.8_InyeccionDependencias)
 * [Ejercicio 2.1.9.ColectorMétricas](https://github.com/sofiamartinez47152-beep/ej_2.1.9_ColectorMetricas)
-* [Ejercicio 2.1.10]()
+* [Ejercicio 2.1.10.AuditoríaSeguridad](https://github.com/sofiamartinez47152-beep/ej_2.1.10_AuditoriaSeguridad)
 #### Ejercitación 2.2:
 * [Ejercicio 2.2.1]()
 * [Ejercicio 2.2.2]()
