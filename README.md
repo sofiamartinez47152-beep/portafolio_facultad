@@ -32,7 +32,7 @@
 * [Ejercicio 2.1.4.CacheMemoria](https://github.com/sofiamartinez47152-beep/ej_2.1.4_CacheMemoria)
 * [Ejercicio 2.1.5.ControladorHardware](https://github.com/sofiamartinez47152-beep/ej_2.1.5_ControladorHardware)
 * [Ejercicio 2.1.6.GestorTema](https://github.com/sofiamartinez47152-beep/ej_2.1.6_GestorTema)
-* [Ejercicio 2.1.7]()
+* [Ejercicio 2.1.7.ColaImpresión](https://github.com/sofiamartinez47152-beep/ej_2.1.7_ColaImpresion)
 * [Ejercicio 2.1.8]()
 * [Ejercicio 2.1.9]()
 * [Ejercicio 2.1.10]()
