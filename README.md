@@ -38,7 +38,7 @@
 * [Ejercicio 2.1.10.AuditoríaSeguridad](https://github.com/sofiamartinez47152-beep/ej_2.1.10_AuditoriaSeguridad)
 #### Ejercitación 2.2:
 * [Ejercicio 2.2.1.ConfiguraciónBiblioteca](https://github.com/sofiamartinez47152-beep/ej_2.2.1_ConfiguracionBiblioteca)
-* [Ejercicio 2.2.2]()
+* [Ejercicio 2.2.2.RegistroActividadesBiblioteca](https://github.com/sofiamartinez47152-beep/ej_2.2.2_RegistroActividadesBiblioteca)
 * [Ejercicio 2.2.3]()
 * [Ejercicio 2.2.4]()
 * [Ejercicio 2.2.5]()
