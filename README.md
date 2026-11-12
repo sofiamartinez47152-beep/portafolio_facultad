@@ -40,7 +40,7 @@
 * [Ejercicio 2.2.1.ConfiguraciónBiblioteca](https://github.com/sofiamartinez47152-beep/ej_2.2.1_ConfiguracionBiblioteca)
 * [Ejercicio 2.2.2.RegistroActividadesBiblioteca](https://github.com/sofiamartinez47152-beep/ej_2.2.2_RegistroActividadesBiblioteca)
 * [Ejercicio 2.2.3.CatálogoCompartidoLibros](https://github.com/sofiamartinez47152-beep/ej_2.2.3_CatalogoCompartidoLibros)
-* [Ejercicio 2.2.4]()
+* [Ejercicio 2.2.4.AdministradorPréstamos](https://github.com/sofiamartinez47152-beep/ej_2.2.4_AdministradorPrestamos)
 * [Ejercicio 2.2.5.GestorReservasSala](https://github.com/sofiamartinez47152-beep/ej_2.2.5_GestorReservasSala)
 * [Ejercicio 2.2.6]()
 * [Ejercicio 2.2.7]()
