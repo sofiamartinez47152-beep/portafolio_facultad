@@ -44,7 +44,7 @@
 * [Ejercicio 2.2.5.GestorReservasSala](https://github.com/sofiamartinez47152-beep/ej_2.2.5_GestorReservasSala)
 * [Ejercicio 2.2.6.ConfiguraciónHospital](https://github.com/sofiamartinez47152-beep/ej_2.2.6_ConfiguracionHospital)
 * [Ejercicio 2.2.7]()
-* [Ejercicio 2.2.8]()
+* [Ejercicio 2.2.8.RegistroMovimientosInsumos](https://github.com/sofiamartinez47152-beep/ej_2.2.8_RegistroMovimientosInsumos)
 * [Ejercicio 2.2.9]()
 * [Ejercicio 2.2.10]()
   
