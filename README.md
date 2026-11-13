@@ -54,7 +54,7 @@
 * [Ejercicio 3.1.3.SistemaNotificaciones](https://github.com/sofiamartinez47152-beep/ej_3.1.3_SistemaNotificaciones)
 * [Ejercicio 3.1.4.ExportadoresReportesFinancieros](https://github.com/sofiamartinez47152-beep/ej_3.1.4_ExportadoresReportesFinancieros)
 * [Ejercicio 3.1.5.GeneradorPersonajesVideojuego](https://github.com/sofiamartinez47152-beep/ej_3.1.5_GeneradorPersonajesVideojuego)
-* [Ejercicio 3.1.6.]()
+* [Ejercicio 3.1.6.FactoriaMetodosPago](https://github.com/sofiamartinez47152-beep/ej_3.1.6_FactoriaMetodosPago)
 * [Ejercicio 3.1.7.]()
 * [Ejercicio 3.1.8.]()
 * [Ejercicio 3.1.9.]()
