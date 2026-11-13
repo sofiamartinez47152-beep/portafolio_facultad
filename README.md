@@ -57,7 +57,7 @@
 * [Ejercicio 3.1.6.FactoríaMétodosPago](https://github.com/sofiamartinez47152-beep/ej_3.1.6_FactoriaMetodosPago)
 * [Ejercicio 3.1.7.GeneradorElementosInterfazGráfica](https://github.com/sofiamartinez47152-beep/ej_3.1.7_GeneradorElementosInterfazGrafica)
 * [Ejercicio 3.1.8.RefactorizaciónCódigoAcoplado](https://github.com/sofiamartinez47152-beep/ej_3.1.8_RefactorizacionCodigoAcoplado)
-* [Ejercicio 3.1.9.]()
+* [Ejercicio 3.1.9.FábricaConectoresIoT](https://github.com/sofiamartinez47152-beep/ej_3.1.9_FabricaConectoresIoT)
 * [Ejercicio 3.1.10.]()
 ### Ejercitación 3.2:
 * [Ejercicio 3.2.1.]()
