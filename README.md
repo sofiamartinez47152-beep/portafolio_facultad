@@ -50,7 +50,7 @@
 ## Unidad 3: Patrón Factory Method
 ### Ejercitación 3.1:
 * [Ejercicio 3.1.1.GeneradorDocumentosDeTexto](https://github.com/sofiamartinez47152-beep/ej_3.1.1_GeneradorDocumentosDeTexto)
-* [Ejercicio 3.1.2.]()
+* [Ejercicio 3.1.2.CreadorConexionesBasesDeDatos](https://github.com/sofiamartinez47152-beep/ej_3.1.2_CreadorConexionesBasesDeDatos)
 * [Ejercicio 3.1.3.]()
 * [Ejercicio 3.1.4.]()
 * [Ejercicio 3.1.5.]()
