@@ -61,7 +61,7 @@
 * [Ejercicio 3.1.10.EmisiónComprobantesFiscales](https://github.com/sofiamartinez47152-beep/ej_3.1.10_EmisionComprobantesFiscales)
 ### Ejercitación 3.2:
 * [Ejercicio 3.2.1.GeneradorPerfilesUsuario](https://github.com/sofiamartinez47152-beep/ej_3.2.1_GeneradorPerfilesUsuario)
-* [Ejercicio 3.2.2.]()
+* [Ejercicio 3.2.2.CreadorConexionRepositorio](https://github.com/sofiamartinez47152-beep/ej_3.2.2_CreadorConexionRepositorio)
 * [Ejercicio 3.2.3.AlertasCanalDeTextos](https://github.com/sofiamartinez47152-beep/ej_3.2.3_AlertasCanalDeTexto)
 * [Ejercicio 3.2.4.]()
 * [Ejercicio 3.2.5.]()
