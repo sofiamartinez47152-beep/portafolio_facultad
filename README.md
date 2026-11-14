@@ -62,7 +62,7 @@
 ### Ejercitación 3.2:
 * [Ejercicio 3.2.1.GeneradorPerfilesUsuario](https://github.com/sofiamartinez47152-beep/ej_3.2.1_GeneradorPerfilesUsuario)
 * [Ejercicio 3.2.2.]()
-* [Ejercicio 3.2.3.]()
+* [Ejercicio 3.2.3.AlertasCanalDeTextos](https://github.com/sofiamartinez47152-beep/ej_3.2.3_AlertasCanalDeTexto)
 * [Ejercicio 3.2.4.]()
 * [Ejercicio 3.2.5.]()
 * [Ejercicio 3.2.6.]()
