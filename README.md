@@ -63,7 +63,7 @@
 * [Ejercicio 3.2.1.GeneradorPerfilesUsuario](https://github.com/sofiamartinez47152-beep/ej_3.2.1_GeneradorPerfilesUsuario)
 * [Ejercicio 3.2.2.CreadorConexionRepositorio](https://github.com/sofiamartinez47152-beep/ej_3.2.2_CreadorConexionRepositorio)
 * [Ejercicio 3.2.3.AlertasCanalDeTextos](https://github.com/sofiamartinez47152-beep/ej_3.2.3_AlertasCanalDeTexto)
-* [Ejercicio 3.2.4.]()
+* [Ejercicio 3.2.4.FábricaFacturasComerciales](https://github.com/sofiamartinez47152-beep/ej_3.2.4_FabricaFacturasComerciales)
 * [Ejercicio 3.2.5.]()
 * [Ejercicio 3.2.6.]()
 * [Ejercicio 3.2.7.]()
