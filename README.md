@@ -65,7 +65,7 @@
 * [Ejercicio 3.2.3.AlertasCanalDeTextos](https://github.com/sofiamartinez47152-beep/ej_3.2.3_AlertasCanalDeTexto)
 * [Ejercicio 3.2.4.FábricaFacturasComerciales](https://github.com/sofiamartinez47152-beep/ej_3.2.4_FabricaFacturasComerciales)
 * [Ejercicio 3.2.5.GeneradorEnemigosVideojuego](https://github.com/sofiamartinez47152-beep/ej_3.2.5_GeneradorEnemigosVideojuego)
-* [Ejercicio 3.2.6.]()
+* [Ejercicio 3.2.6.FactoríaEnvíoLogístico](https://github.com/sofiamartinez47152-beep/ej_3.2.6_FactoriaEnvioLogistico)
 * [Ejercicio 3.2.7.]()
 * [Ejercicio 3.2.8.]()
 * [Ejercicio 3.2.9.]()
