@@ -67,7 +67,7 @@
 * [Ejercicio 3.2.5.GeneradorEnemigosVideojuego](https://github.com/sofiamartinez47152-beep/ej_3.2.5_GeneradorEnemigosVideojuego)
 * [Ejercicio 3.2.6.FactoríaEnvíoLogístico](https://github.com/sofiamartinez47152-beep/ej_3.2.6_FactoriaEnvioLogistico)
 * [Ejercicio 3.2.7.GeneradorInterfazMinimalista](https://github.com/sofiamartinez47152-beep/ej_3.2.7_GeneradorInterfazMinimalista)
-* [Ejercicio 3.2.8.]()
+* [Ejercicio 3.2.8.RefactorizaciónFactoryMethod](https://github.com/sofiamartinez47152-beep/ej_3.2.8_RefactorizacionFactoryMethod)
 * [Ejercicio 3.2.9.]()
 * [Ejercicio 3.2.10.]()
 ## Unidad 4: Patrón Observer
