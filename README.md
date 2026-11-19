@@ -72,7 +72,7 @@
 * [Ejercicio 3.2.10.EmisiónDeTítulos](https://github.com/sofiamartinez47152-beep/ej_3.2.10_EmisionDeTitulos)
 ## Unidad 4: Patrón Observer
 ### Ejercitación 4.1:
-* [Ejercicio 4.1.1.]()
+* [Ejercicio 4.1.1.NotificadorCambioTemperatura](https://github.com/sofiamartinez47152-beep/NotificadorCambioTemperatura)
 * [Ejercicio 4.1.2.]()
 * [Ejercicio 4.1.3.]()
 * [Ejercicio 4.1.4.]()
