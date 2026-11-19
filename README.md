@@ -12,17 +12,6 @@
 * [Ejercicio 2.1.8.Estudiante.ArrayList](https://github.com/sofiamartinez47152-beep/ej_2.1.8_Estudiante.ArrayList)
 * [Ejercicio 2.1.9.Producto.CarritoDeCompras](https://github.com/sofiamartinez47152-beep/ej_2.1.9_Producto.CarritoDeCompras)
 * [Ejercicio 2.1.10.Personaje]()
-### Ejercitación 2.2:
-* [Ejercicio 2.2.1.ArticuloGeek]()
-* [Ejercicio 2.2.2.VideoJuego]()
-* [Ejercicio 2.2.3.ConsolaRetro]()
-* [Ejercicio 2.2.4.CajaRegistradora]()
-* [Ejercicio 2.2.5.SocioGeek]()
-* [Ejercicio 2.2.6.Comic]()
-* [Ejercicio 2.2.7.CalculadoraPromocion]()
-* [Ejercicio 2.2.8.MangaVolume]()
-* [Ejercicio 2.2.9.GiftCard.Cliente]()
-* [Ejercicio 2.2.10.ColeccionLote.ArticuloGeek]()
 # Diseño de Software
 ## Unidad 2: Patrón Singleton
 ### Ejercitación 2.1:
