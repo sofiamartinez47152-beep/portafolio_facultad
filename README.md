@@ -70,7 +70,7 @@
 * [Ejercicio 4.1.7.SuscripciónCanalesNoticias](https://github.com/sofiamartinez47152-beep/ej_4.1.7_SuscripcionCanalesNoticias)
 * [Ejercicio 4.1.8.RefactorizaciónCódigoAcoplado](https://github.com/sofiamartinez47152-beep/ej_4.1.8_RefactorizacionCodigoAcoplado)
 * [Ejercicio 4.1.9.ArquitecturaMicroserviciosSimulados](https://github.com/sofiamartinez47152-beep/ej_4.1.9_ArquitecturaMicroserviciosSimulados)
-* [Ejercicio 4.1.10.]()
+* [Ejercicio 4.1.10.NotificaciónRiesgosYCumplimientoLegal](https://github.com/sofiamartinez47152-beep/ej_4.1.10_NotificacionRiesgosYCumplimientoLegal)
 ### Ejercitación 4.2:
 * [Ejercicio 4.2.1.]()
 * [Ejercicio 4.2.2.]()
