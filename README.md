@@ -72,7 +72,7 @@
 * [Ejercicio 4.1.9.ArquitecturaMicroserviciosSimulados](https://github.com/sofiamartinez47152-beep/ej_4.1.9_ArquitecturaMicroserviciosSimulados)
 * [Ejercicio 4.1.10.NotificaciónRiesgosYCumplimientoLegal](https://github.com/sofiamartinez47152-beep/ej_4.1.10_NotificacionRiesgosYCumplimientoLegal)
 ### Ejercitación 4.2:
-* [Ejercicio 4.2.1.]()
+* [Ejercicio 4.2.1.NotificadorClicInterfaz](https://github.com/sofiamartinez47152-beep/ej_4.2.1_NotificadorClicInterfaz)
 * [Ejercicio 4.2.2.]()
 * [Ejercicio 4.2.3.]()
 * [Ejercicio 4.2.4.]()
