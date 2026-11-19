@@ -74,7 +74,7 @@
 ### Ejercitación 4.2:
 * [Ejercicio 4.2.1.NotificadorClicInterfaz](https://github.com/sofiamartinez47152-beep/ej_4.2.1_NotificadorClicInterfaz)
 * [Ejercicio 4.2.2.EstadoConexiónred](https://github.com/sofiamartinez47152-beep/ej_4.2.2_EstadoConexionRed)
-* [Ejercicio 4.2.3.]()
+* [Ejercicio 4.2.3.MarcadorPuntuaciónVideojuego](https://github.com/sofiamartinez47152-beep/ej_4.2.3_MarcadorPuntuacionVideojuego)
 * [Ejercicio 4.2.4.]()
 * [Ejercicio 4.2.5.]()
 * [Ejercicio 4.2.6.]()
