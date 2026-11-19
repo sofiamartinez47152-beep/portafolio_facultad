@@ -62,7 +62,7 @@
 ## Unidad 4: Patrón Observer
 ### Ejercitación 4.1:
 * [Ejercicio 4.1.1.NotificadorCambioTemperatura](https://github.com/sofiamartinez47152-beep/NotificadorCambioTemperatura)
-* [Ejercicio 4.1.2.]()
+* [Ejercicio 4.1.2.SincronizadorInterfazReproductor](https://github.com/sofiamartinez47152-beep/ej_4.1.2_SincronizadorInterfazReproductor)
 * [Ejercicio 4.1.3.]()
 * [Ejercicio 4.1.4.]()
 * [Ejercicio 4.1.5.]()
