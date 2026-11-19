@@ -67,7 +67,7 @@
 * [Ejercicio 4.1.4.SistemaAlertasStockBajo](https://github.com/sofiamartinez47152-beep/ej_4.1.4_SistemaAlertasStockBajo)
 * [Ejercicio 4.1.5.SensoresEdificioInteligente](https://github.com/sofiamartinez47152-beep/ej_4.1.5_SensoresEdificioInteligente)
 * [Ejercicio 4.1.6.CotizacionesTiempoReal](https://github.com/sofiamartinez47152-beep/ej_4.1.6_CotizacionesTiempoReal)
-* [Ejercicio 4.1.7.]()
+* [Ejercicio 4.1.7.SuscripciónCanalesNoticias](https://github.com/sofiamartinez47152-beep/ej_4.1.7_SuscripcionCanalesNoticias)
 * [Ejercicio 4.1.8.]()
 * [Ejercicio 4.1.9.]()
 * [Ejercicio 4.1.10.]()
