@@ -78,7 +78,7 @@
 * [Ejercicio 4.2.4.SistemaAlertasPrecio](https://github.com/sofiamartinez47152-beep/ej_4.2.4_SistemaAlertasPrecio)
 * [Ejercicio 4.2.5.AutomatizaciónPersianas](https://github.com/sofiamartinez47152-beep/ej_4.2.5_AutomatizacionPersianas)
 * [Ejercicio 4.2.6.PanelFinanciero](https://github.com/sofiamartinez47152-beep/ej_4.2.6_PanelFinanciero)
-* [Ejercicio 4.2.7.]()
+* [Ejercicio 4.2.7.SuscripciónCanalesStreaming](https://github.com/sofiamartinez47152-beep/ej_4.2.7_SuscripcionCanalesStreaming)
 * [Ejercicio 4.2.8.]()
 * [Ejercicio 4.2.9.]()
 * [Ejercicio 4.2.10.]()
