@@ -81,4 +81,4 @@
 * [Ejercicio 4.2.7.SuscripciónCanalesStreaming](https://github.com/sofiamartinez47152-beep/ej_4.2.7_SuscripcionCanalesStreaming)
 * [Ejercicio 4.2.8.RefactorizaciónHaciaBusEventos](https://github.com/sofiamartinez47152-beep/ej_4.2.8_RefactorizacionHaciaBusEventos)
 * [Ejercicio 4.2.9.MotorMonitoreoServidores](https://github.com/sofiamartinez47152-beep/ej_4.2.9_MotorMonitoreoServidores)
-* [Ejercicio 4.2.10.]()
+* [Ejercicio 4.2.10.CumplimientoNormativoAuditoríaRiesgos](https://github.com/sofiamartinez47152-beep/ej_4.2.10_CumplimientoNormativoAuditoriaRiesgos)
